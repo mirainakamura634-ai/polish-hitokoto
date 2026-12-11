@@ -1,0 +1,7 @@
+# 公開しないもの（この PC での作業用の設定）
+.claude/
+.impeccable/
+__pycache__/
+
+# 指示書（この PC にだけ残す）
+polish-app-spec2.md

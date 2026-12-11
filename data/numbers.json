@@ -1,0 +1,25 @@
+{
+  "groups": [
+    {
+      "id": "0-10",
+      "title": "0〜10",
+      "en": "Zero to ten",
+      "desc": "まずはここから。指で数えながら言ってみよう",
+      "items": [
+        { "id": "num-0",  "value": "0",  "pl": "zero",     "kana": "[ゼ]ロ",       "ja": "0（ゼロ）", "en": "zero",  "es": "cero" },
+        { "id": "num-1",  "value": "1",  "pl": "jeden",    "kana": "[イェ]デン",   "ja": "1（いち）", "en": "one",   "es": "uno",
+          "note": "女性名詞の前では jedna（[イェド]ナ）、中性名詞の前では jedno（[イェド]ノ）に変わります" },
+        { "id": "num-2",  "value": "2",  "pl": "dwa",      "kana": "[ドヴァ]",     "ja": "2（に）",   "en": "two",   "es": "dos",
+          "note": "女性名詞の前では dwie（[ドヴィェ]）に変わります" },
+        { "id": "num-3",  "value": "3",  "pl": "trzy",     "kana": "[チシ]",       "ja": "3（さん）", "en": "three", "es": "tres" },
+        { "id": "num-4",  "value": "4",  "pl": "cztery",   "kana": "チ[テ]リ",     "ja": "4（よん）", "en": "four",  "es": "cuatro" },
+        { "id": "num-5",  "value": "5",  "pl": "pięć",     "kana": "[ピェンチ]",   "ja": "5（ご）",   "en": "five",  "es": "cinco" },
+        { "id": "num-6",  "value": "6",  "pl": "sześć",    "kana": "[シェシチ]",   "ja": "6（ろく）", "en": "six",   "es": "seis" },
+        { "id": "num-7",  "value": "7",  "pl": "siedem",   "kana": "[シェ]デム",   "ja": "7（なな）", "en": "seven", "es": "siete" },
+        { "id": "num-8",  "value": "8",  "pl": "osiem",    "kana": "[オ]シェム",   "ja": "8（はち）", "en": "eight", "es": "ocho" },
+        { "id": "num-9",  "value": "9",  "pl": "dziewięć", "kana": "[ジェ]ヴィェンチ", "ja": "9（きゅう）", "en": "nine", "es": "nueve" },
+        { "id": "num-10", "value": "10", "pl": "dziesięć", "kana": "[ジェ]シェンチ", "ja": "10（じゅう）", "en": "ten",  "es": "diez" }
+      ]
+    }
+  ]
+}

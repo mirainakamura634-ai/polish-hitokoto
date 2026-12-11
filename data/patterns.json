@@ -1,0 +1,227 @@
+{
+  "wordLists": {
+    "nouns": {
+      "title": "名詞",
+      "words": [
+        { "base": "kawa", "baseKana": "[カ]ヴァ", "form": "kaw|ę", "kana": "[カ]ヴェ",
+          "ja": "コーヒー", "jaHave": "コーヒーを持っています",
+          "en": "coffee", "enA": "coffee", "es": "el café", "esA": "café",
+          "rule": "女性名詞：-a → -ę" },
+        { "base": "herbata", "baseKana": "ヘル[バ]タ", "form": "herbat|ę", "kana": "ヘル[バ]テ",
+          "ja": "紅茶", "jaHave": "紅茶を持っています",
+          "en": "tea", "enA": "tea", "es": "el té", "esA": "té",
+          "rule": "女性名詞：-a → -ę" },
+        { "base": "czekolada", "baseKana": "チェコ[ラ]ダ", "form": "czekolad|ę", "kana": "チェコ[ラ]デ",
+          "ja": "チョコレート", "jaHave": "チョコレートを持っています",
+          "en": "chocolate", "enA": "chocolate", "es": "el chocolate", "esA": "chocolate",
+          "rule": "女性名詞：-a → -ę" },
+        { "base": "siostra", "baseKana": "[ショス]トラ", "form": "siostr|ę", "kana": "[ショス]トレ",
+          "ja": "姉妹", "jaHave": "姉妹がいます",
+          "en": "my sister", "enA": "a sister", "enYou": "your sister", "es": "mi hermana", "esA": "una hermana", "esYou": "tu hermana",
+          "rule": "女性名詞：-a → -ę" },
+        { "base": "piwo", "baseKana": "[ピ]ヴォ", "form": "piwo", "kana": "[ピ]ヴォ",
+          "ja": "ビール", "jaHave": "ビールを持っています",
+          "en": "beer", "enA": "beer", "es": "la cerveza", "esA": "cerveza",
+          "rule": "中性名詞：変わらない" },
+        { "base": "wino", "baseKana": "[ヴィ]ノ", "form": "wino", "kana": "[ヴィ]ノ",
+          "ja": "ワイン", "jaHave": "ワインを持っています",
+          "en": "wine", "enA": "wine", "es": "el vino", "esA": "vino",
+          "rule": "中性名詞：変わらない" },
+        { "base": "ser", "baseKana": "[セル]", "form": "ser", "kana": "[セル]",
+          "ja": "チーズ", "jaHave": "チーズを持っています",
+          "en": "cheese", "enA": "cheese", "es": "el queso", "esA": "queso",
+          "rule": "男性名詞（モノ）：変わらない" },
+        { "base": "chleb", "baseKana": "[フレプ]", "form": "chleb", "kana": "[フレプ]",
+          "ja": "パン", "jaHave": "パンを持っています",
+          "en": "bread", "enA": "bread", "es": "el pan", "esA": "pan",
+          "rule": "男性名詞（モノ）：変わらない" },
+        { "base": "kot", "baseKana": "[コト]", "form": "kot|a", "kana": "[コ]タ",
+          "ja": "猫", "jaHave": "猫を飼っています",
+          "en": "the cat", "enA": "a cat", "es": "el gato", "esA": "un gato",
+          "rule": "男性名詞（生き物）：-a が付く" },
+        { "base": "brat", "baseKana": "[ブラト]", "form": "brat|a", "kana": "[ブラ]タ",
+          "ja": "兄弟", "jaHave": "兄弟がいます",
+          "en": "my brother", "enA": "a brother", "enYou": "your brother", "es": "mi hermano", "esA": "un hermano", "esYou": "tu hermano",
+          "rule": "男性名詞（生き物）：-a が付く" }
+      ]
+    },
+    "verbs": {
+      "title": "動詞（原形）",
+      "words": [
+        { "base": "gotować", "form": "gotować", "kana": "ゴ[ト]ヴァチ",
+          "ja": "料理する", "jaWant": "料理したい", "en": "cook", "es": "cocinar",
+          "rule": "動詞：原形のまま" },
+        { "base": "czytać", "form": "czytać", "kana": "[チ]タチ",
+          "ja": "読む", "jaWant": "読みたい", "en": "read", "es": "leer",
+          "rule": "動詞：原形のまま" },
+        { "base": "spać", "form": "spać", "kana": "[スパチ]",
+          "ja": "寝る", "jaWant": "寝たい", "en": "sleep", "es": "dormir",
+          "rule": "動詞：原形のまま" },
+        { "base": "jeść", "form": "jeść", "kana": "[イェシチ]",
+          "ja": "食べる", "jaWant": "食べたい", "en": "eat", "es": "comer",
+          "rule": "動詞：原形のまま" },
+        { "base": "pić", "form": "pić", "kana": "[ピチ]",
+          "ja": "飲む", "jaWant": "飲みたい", "en": "drink", "es": "beber",
+          "rule": "動詞：原形のまま" }
+      ]
+    }
+  },
+
+  "patterns": [
+    {
+      "id": "pat-tojest", "order": 1,
+      "template": "To jest {word}.", "kana": "ト [イェ]スト {word}",
+      "meaning": "これは___です",
+      "changes": false,
+      "grammarNote": "語尾は変わらない（辞書の形のまま）",
+      "parts": [
+        { "pl": "To", "kana": "ト", "ja": "これ" },
+        { "pl": "jest", "kana": "[イェ]スト", "ja": "〜です" }
+      ],
+      "lists": [
+        { "list": "nouns", "use": "base", "ja": "これは{ja}です", "en": "This is {en}.", "es": "Es {es}." }
+      ],
+      "grammar": ["rule-nochange"]
+    },
+    {
+      "id": "pat-lubie", "order": 2,
+      "template": "Lubię {word}.", "kana": "[ル]ビェ {word}",
+      "meaning": "私は___が好きです",
+      "changes": true,
+      "grammarNote": "「〜を」の形（対格）。女性名詞は -a → -ę。動詞なら原形のまま",
+      "parts": [
+        { "pl": "Lubię", "kana": "[ル]ビェ", "ja": "私は好き" }
+      ],
+      "lists": [
+        { "list": "nouns", "use": "form", "ja": "私は{ja}が好きです", "en": "I like {en}.", "es": "Me gusta {es}." },
+        { "list": "verbs", "use": "form", "ja": "私は{ja}のが好きです", "en": "I like to {en}.", "es": "Me gusta {es}." }
+      ],
+      "grammar": ["rule-accusative", "rule-verb-verb"]
+    },
+    {
+      "id": "pat-czylubisz", "order": 3,
+      "template": "Czy lubisz {word}?", "kana": "チ [ル]ビシュ {word}",
+      "meaning": "___は好き？",
+      "changes": true,
+      "grammarNote": "Lubię と同じ「〜を」の形。答えは Tak!（はい）／ Nie.（いいえ）でOK",
+      "parts": [
+        { "pl": "Czy", "kana": "チ", "ja": "〜か？（質問のしるし）" },
+        { "pl": "lubisz", "kana": "[ル]ビシュ", "ja": "あなたは好き" }
+      ],
+      "lists": [
+        { "list": "nouns", "use": "form", "ja": "{ja}は好き？", "en": "Do you like {enYou|en}?", "es": "¿Te gusta {esYou|es}?" }
+      ],
+      "grammar": ["rule-accusative", "rule-ja-ty", "rule-negation"]
+    },
+    {
+      "id": "pat-mam", "order": 4,
+      "template": "Mam {word}.", "kana": "[マム] {word}",
+      "meaning": "私は___を持っている／___がいます",
+      "changes": true,
+      "grammarNote": "Lubię と同じ「〜を」の形",
+      "parts": [
+        { "pl": "Mam", "kana": "[マム]", "ja": "私は持っている" }
+      ],
+      "lists": [
+        { "list": "nouns", "use": "form", "ja": "私は{jaHave}", "en": "I have {enA}.", "es": "Tengo {esA}." }
+      ],
+      "grammar": ["rule-accusative", "rule-ja-ty"]
+    },
+    {
+      "id": "pat-chce", "order": 5,
+      "template": "Chcę {word}.", "kana": "[フ]ツェ {word}",
+      "meaning": "私は___したい",
+      "changes": false,
+      "grammarNote": "語尾は変わらない（後ろは動詞の原形）",
+      "parts": [
+        { "pl": "Chcę", "kana": "[フ]ツェ", "ja": "私は〜したい" }
+      ],
+      "lists": [
+        { "list": "verbs", "use": "form", "ja": "私は{jaWant}です", "en": "I want to {en}.", "es": "Quiero {es}." }
+      ],
+      "grammar": ["rule-verb-verb", "rule-ja-ty"]
+    }
+  ],
+
+  "grammar": [
+    {
+      "id": "rule-nochange",
+      "title": "語尾が変わらない型",
+      "points": [
+        "To jest ___（これは___です）の後ろは、辞書の形のまま使います。",
+        "覚えた単語を、そのまま入れるだけでOK！"
+      ],
+      "examples": [
+        { "pl": "To jest kawa.", "kana": "ト [イェ]スト [カ]ヴァ", "ja": "これはコーヒーです" },
+        { "pl": "To jest kot.", "kana": "ト [イェ]スト [コト]", "ja": "これは猫です" }
+      ]
+    },
+    {
+      "id": "rule-accusative",
+      "title": "「〜を」の形（対格）",
+      "points": [
+        "Lubię / Czy lubisz / Mam の後ろの名詞は、「〜を」の形に変わります。",
+        "名詞の種類（性）は、だいたい語尾でわかります。-a で終わる → 女性名詞、-o で終わる → 中性名詞、子音で終わる → 男性名詞。"
+      ],
+      "table": {
+        "head": ["名詞の種類", "変わり方", "例"],
+        "rows": [
+          ["女性名詞", "-a → -ę", { "pl": "kawa → kaw|ę" }],
+          ["男性名詞（生き物）", "-a が付く", { "pl": "kot → kot|a" }],
+          ["男性名詞（モノ）", "変わらない", { "pl": "ser → ser" }],
+          ["中性名詞", "変わらない", { "pl": "piwo → piwo" }]
+        ]
+      },
+      "examples": [
+        { "pl": "Lubię kaw|ę.", "kana": "[ル]ビェ [カ]ヴェ", "ja": "私はコーヒーが好きです" },
+        { "pl": "Mam kot|a.", "kana": "[マム] [コ]タ", "ja": "私は猫を飼っています" }
+      ]
+    },
+    {
+      "id": "rule-verb-verb",
+      "title": "動詞＋動詞",
+      "points": [
+        "Lubię（好き）や Chcę（〜したい）の後ろに動詞を入れるときは、原形（辞書の形）のまま使います。",
+        "動詞の原形は、たいてい -ć で終わります（gotować, czytać, spać, jeść, pić）。"
+      ],
+      "examples": [
+        { "pl": "Lubię gotować.", "kana": "[ル]ビェ ゴ[ト]ヴァチ", "ja": "私は料理するのが好きです" },
+        { "pl": "Chcę spać.", "kana": "[フ]ツェ [スパチ]", "ja": "私は寝たいです" }
+      ]
+    },
+    {
+      "id": "rule-ja-ty",
+      "title": "「私」と「あなた」の形",
+      "points": [
+        "動詞は、だれがするかで形が変わります。まずは「私」と「あなた」の2つを覚えましょう。",
+        "「私」は -ę や -m、「あなた」は -sz や -ś で終わることが多いです。"
+      ],
+      "table": {
+        "head": ["意味", "私", "あなた"],
+        "rows": [
+          ["〜です", { "pl": "jestem", "kana": "[イェ]ステム" }, { "pl": "jesteś", "kana": "[イェ]ステシ" }],
+          ["持つ", { "pl": "mam", "kana": "[マム]" }, { "pl": "masz", "kana": "[マシュ]" }],
+          ["好き", { "pl": "lubię", "kana": "[ル]ビェ" }, { "pl": "lubisz", "kana": "[ル]ビシュ" }],
+          ["〜したい", { "pl": "chcę", "kana": "[フ]ツェ" }, { "pl": "chcesz", "kana": "[フ]ツェシュ" }]
+        ]
+      },
+      "examples": [
+        { "pl": "Czy lubisz kawę?", "kana": "チ [ル]ビシュ [カ]ヴェ", "ja": "コーヒーは好き？" },
+        { "pl": "Tak, lubię kawę.", "kana": "タク [ル]ビェ [カ]ヴェ", "ja": "うん、コーヒーが好き" }
+      ]
+    },
+    {
+      "id": "rule-negation",
+      "title": "否定は後で学ぶ",
+      "points": [
+        "「Nie lubię ___（___は好きじゃない）」のように否定すると、名詞はまた別の形に変わります。",
+        "最初は「Tak!（はい）」「Nie.（いいえ）」とだけ答えればOK！"
+      ],
+      "examples": [
+        { "pl": "Czy lubisz piwo?", "kana": "チ [ル]ビシュ [ピ]ヴォ", "ja": "ビールは好き？" },
+        { "pl": "Tak!", "kana": "タク", "ja": "はい！" },
+        { "pl": "Nie.", "kana": "ニェ", "ja": "いいえ。" }
+      ]
+    }
+  ]
+}

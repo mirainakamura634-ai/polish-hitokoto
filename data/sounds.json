@@ -1,0 +1,68 @@
+{
+  "groups": [
+    {
+      "id": "special",
+      "title": "特殊文字",
+      "en": "Special letters",
+      "desc": "ポーランド語だけにある、しるし付きの文字",
+      "items": [
+        { "id": "snd-a-ogonek", "letter": "ą", "hint": "鼻にかかった「オン」",
+          "example": { "pl": "mąka", "kana": "[モン]カ", "ja": "小麦粉", "en": "flour", "es": "harina" } },
+        { "id": "snd-e-ogonek", "letter": "ę", "hint": "鼻にかかった「エン」。語末ではほぼ「エ」",
+          "example": { "pl": "dziękuję", "kana": "ジェン[ク]イェ", "ja": "ありがとう", "en": "thank you", "es": "gracias" } },
+        { "id": "snd-c-acute", "letter": "ć", "hint": "やわらかい「チ」",
+          "example": { "pl": "być", "kana": "ビチ", "ja": "〜である", "en": "to be", "es": "ser / estar" } },
+        { "id": "snd-l-stroke", "letter": "ł", "hint": "英語の w（「ウ」）",
+          "example": { "pl": "miło", "kana": "[ミ]ウォ", "ja": "うれしい", "en": "nice / pleasant", "es": "agradable" } },
+        { "id": "snd-n-acute", "letter": "ń", "hint": "「ニ」（ニャ行）",
+          "example": { "pl": "dzień", "kana": "ジェン", "ja": "日", "en": "day", "es": "día" } },
+        { "id": "snd-o-acute", "letter": "ó", "hint": "「ウ」（u と同じ音）",
+          "example": { "pl": "mówię", "kana": "[ム]ヴィエ", "ja": "私は話す", "en": "I speak", "es": "hablo" } },
+        { "id": "snd-s-acute", "letter": "ś", "hint": "やわらかい「シ」",
+          "example": { "pl": "cześć", "kana": "チェシチ", "ja": "やあ", "en": "hi", "es": "hola" } },
+        { "id": "snd-z-acute", "letter": "ź", "hint": "やわらかい「ジ」",
+          "example": { "pl": "źle", "kana": "ジレ", "ja": "悪く", "en": "badly", "es": "mal" } },
+        { "id": "snd-z-dot", "letter": "ż", "hint": "「ジュ」",
+          "example": { "pl": "żona", "kana": "[ジョ]ナ", "ja": "妻", "en": "wife", "es": "esposa" } }
+      ]
+    },
+    {
+      "id": "digraphs",
+      "title": "2文字で1音のつづり",
+      "en": "Two letters, one sound",
+      "desc": "2つの文字をまとめて、1つの音で読みます",
+      "items": [
+        { "id": "snd-cz", "letter": "cz", "hint": "硬い「チ」",
+          "example": { "pl": "czas", "kana": "チャス", "ja": "時間", "en": "time", "es": "tiempo" } },
+        { "id": "snd-sz", "letter": "sz", "hint": "硬い「シュ」",
+          "example": { "pl": "masz", "kana": "マシュ", "ja": "あなたは持っている", "en": "you have", "es": "tienes" } },
+        { "id": "snd-rz", "letter": "rz", "hint": "「ジュ」（ż と同じ音）",
+          "example": { "pl": "morze", "kana": "[モ]ジェ", "ja": "海", "en": "sea", "es": "mar" } },
+        { "id": "snd-ch", "letter": "ch", "hint": "のどの奥の「フ／ハ」",
+          "example": { "pl": "chleb", "kana": "フレプ", "ja": "パン", "en": "bread", "es": "pan" } },
+        { "id": "snd-dz", "letter": "dz", "hint": "「ヅ」",
+          "example": { "pl": "dzwon", "kana": "ヅヴォン", "ja": "鐘", "en": "bell", "es": "campana" } },
+        { "id": "snd-dz-dot", "letter": "dż", "hint": "硬い「ヂュ」",
+          "example": { "pl": "dżem", "kana": "ヂェム", "ja": "ジャム", "en": "jam", "es": "mermelada" } },
+        { "id": "snd-ci-si-zi-ni", "letter": "ci / si / zi / ni", "hint": "後ろに母音がつくと、それぞれ ć / ś / ź / ń と同じ音",
+          "example": { "pl": "ciocia", "kana": "[チョ]チャ", "ja": "おば", "en": "aunt", "es": "tía" } }
+      ]
+    },
+    {
+      "id": "tricky",
+      "title": "まちがえやすい文字",
+      "en": "Tricky letters",
+      "desc": "英語やローマ字とは読み方がちがう文字",
+      "items": [
+        { "id": "snd-w", "letter": "w", "hint": "「ヴ」（英語の w ではない）",
+          "example": { "pl": "woda", "kana": "[ヴォ]ダ", "ja": "水", "en": "water", "es": "agua" } },
+        { "id": "snd-j", "letter": "j", "hint": "ヤ行の音",
+          "example": { "pl": "jak", "kana": "ヤク", "ja": "どのように", "en": "how", "es": "cómo" } },
+        { "id": "snd-c", "letter": "c", "hint": "「ツ」",
+          "example": { "pl": "córka", "kana": "[ツル]カ", "ja": "娘", "en": "daughter", "es": "hija" } },
+        { "id": "snd-y", "letter": "y", "hint": "「イ」と「ウ」の中間の暗い音",
+          "example": { "pl": "ty", "kana": "ティ", "ja": "君", "en": "you (informal)", "es": "tú" } }
+      ]
+    }
+  ]
+}

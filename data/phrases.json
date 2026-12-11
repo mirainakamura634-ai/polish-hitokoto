@@ -1,0 +1,311 @@
+{
+  "categories": [
+    { "id": "greet",     "name": "挨拶・お礼",   "en": "Greetings & thanks", "icon": "👋" },
+    { "id": "meal",      "name": "食事",         "en": "At the table",       "icon": "🍽️" },
+    { "id": "celebrate", "name": "お祝い",       "en": "Celebrations",       "icon": "🎉" },
+    { "id": "care",      "name": "気づかい",     "en": "Caring words",       "icon": "💗" },
+    { "id": "help",      "name": "困ったとき",   "en": "When you're stuck",  "icon": "🆘" }
+  ],
+  "phrases": [
+    {
+      "id": "greet-001", "category": "挨拶・お礼",
+      "pl": "Dzień dobry", "kana": "ジェン [ド]ブリ",
+      "ja": "こんにちは", "en": "Hello / Good morning", "es": "Buenos días",
+      "words": [
+        { "pl": "Dzień", "kana": "[ジェン]", "ja": "日" },
+        { "pl": "dobry", "kana": "[ド]ブリ", "ja": "良い" }
+      ],
+      "note": "直訳は「良い日」。朝から夕方まで使えます"
+    },
+    {
+      "id": "greet-002", "category": "挨拶・お礼",
+      "pl": "Dobry wieczór", "kana": "[ド]ブリ [ヴィェ]チュル",
+      "ja": "こんばんは", "en": "Good evening", "es": "Buenas noches",
+      "words": [
+        { "pl": "Dobry", "kana": "[ド]ブリ", "ja": "良い" },
+        { "pl": "wieczór", "kana": "[ヴィェ]チュル", "ja": "夜" }
+      ],
+      "note": "直訳は「良い夜」"
+    },
+    {
+      "id": "greet-003", "category": "挨拶・お礼",
+      "pl": "Cześć", "kana": "[チェ]シチ",
+      "ja": "やあ／じゃあね（親しい人に）", "en": "Hi / Bye", "es": "Hola / Chao",
+      "words": [
+        { "pl": "Cześć", "kana": "[チェ]シチ", "ja": "敬意（もとの意味）" }
+      ],
+      "note": "会ったときも、別れるときも使えます。家族や友だちなど親しい人向け"
+    },
+    {
+      "id": "greet-004", "category": "挨拶・お礼",
+      "pl": "Do widzenia", "kana": "ド ヴィ[ジェ]ニャ",
+      "ja": "さようなら", "en": "Goodbye", "es": "Adiós / Hasta la vista",
+      "words": [
+        { "pl": "Do", "kana": "ド", "ja": "〜まで" },
+        { "pl": "widzenia", "kana": "ヴィ[ジェ]ニャ", "ja": "会うこと" }
+      ],
+      "note": "直訳は「また会うときまで」"
+    },
+    {
+      "id": "greet-005", "category": "挨拶・お礼",
+      "pl": "Dziękuję", "kana": "ジェン[ク]イェ",
+      "ja": "ありがとう", "en": "Thank you", "es": "Gracias",
+      "words": [
+        { "pl": "Dziękuję", "kana": "ジェン[ク]イェ", "ja": "私は感謝する" }
+      ],
+      "note": "1語で「私は感謝します」という意味"
+    },
+    {
+      "id": "greet-006", "category": "挨拶・お礼",
+      "pl": "Dziękuję bardzo", "kana": "ジェン[ク]イェ [バル]ゾ",
+      "ja": "どうもありがとう", "en": "Thank you very much", "es": "Muchas gracias",
+      "words": [
+        { "pl": "Dziękuję", "kana": "ジェン[ク]イェ", "ja": "ありがとう" },
+        { "pl": "bardzo", "kana": "[バル]ゾ", "ja": "とても" }
+      ]
+    },
+    {
+      "id": "greet-007", "category": "挨拶・お礼",
+      "pl": "Proszę", "kana": "[プロ]シェ",
+      "ja": "どうぞ／どういたしまして", "en": "Please / You're welcome", "es": "Por favor / De nada",
+      "words": [
+        { "pl": "Proszę", "kana": "[プロ]シェ", "ja": "私はお願いする" }
+      ],
+      "note": "お願いするとき、物を渡すとき、お礼への返事など、いろいろな場面で使える万能の言葉"
+    },
+    {
+      "id": "greet-008", "category": "挨拶・お礼",
+      "pl": "Przepraszam", "kana": "プシェ[プラ]シャム",
+      "ja": "ごめんなさい／すみません", "en": "Sorry / Excuse me", "es": "Perdón / Disculpa",
+      "words": [
+        { "pl": "Przepraszam", "kana": "プシェ[プラ]シャム", "ja": "私は謝る" }
+      ],
+      "note": "謝るときにも、人に話しかけるときの「すみません」にも使えます"
+    },
+    {
+      "id": "greet-009", "category": "挨拶・お礼",
+      "pl": "Tak / Nie", "kana": "タク / ニェ", "say": "Tak. Nie.",
+      "ja": "はい / いいえ", "en": "Yes / No", "es": "Sí / No",
+      "words": [
+        { "pl": "Tak", "kana": "タク", "ja": "はい" },
+        { "pl": "Nie", "kana": "ニェ", "ja": "いいえ" }
+      ],
+      "note": "Nie は「〜ない」という否定にも使います（Nie rozumiem.＝わかりません）"
+    },
+
+    {
+      "id": "meal-001", "category": "食事",
+      "pl": "Smacznego!", "kana": "スマチ[ネ]ゴ",
+      "ja": "召し上がれ／いただきます", "en": "Enjoy your meal!", "es": "¡Buen provecho!",
+      "words": [
+        { "pl": "Smacznego", "kana": "スマチ[ネ]ゴ", "ja": "おいしい（食事を）" }
+      ],
+      "note": "直訳は「おいしい食事を（願います）」。食べる前に、みんなで言い合います"
+    },
+    {
+      "id": "meal-002", "category": "食事",
+      "pl": "Pyszne!", "kana": "[ピシュ]ネ",
+      "ja": "おいしい！", "en": "Delicious!", "es": "¡Qué rico!",
+      "words": [
+        { "pl": "Pyszne", "kana": "[ピシュ]ネ", "ja": "とてもおいしい" }
+      ],
+      "note": "料理をほめるときの言葉。作ってくれた人にぜひ"
+    },
+    {
+      "id": "meal-003", "category": "食事",
+      "pl": "Na zdrowie!", "kana": "ナ [ズドロ]ヴィェ",
+      "ja": "乾杯！", "en": "Cheers!", "es": "¡Salud!",
+      "words": [
+        { "pl": "Na", "kana": "ナ", "ja": "〜に" },
+        { "pl": "zdrowie", "kana": "[ズドロ]ヴィェ", "ja": "健康" }
+      ],
+      "note": "直訳は「健康に」。くしゃみをした人にも言います"
+    },
+    {
+      "id": "meal-004", "category": "食事",
+      "pl": "Poproszę jeszcze.", "kana": "ポ[プロ]シェ [イェシュ]チェ",
+      "ja": "もう少しください", "en": "A bit more, please.", "es": "Un poco más, por favor.",
+      "words": [
+        { "pl": "Poproszę", "kana": "ポ[プロ]シェ", "ja": "お願いします" },
+        { "pl": "jeszcze", "kana": "[イェシュ]チェ", "ja": "もっと" }
+      ]
+    },
+    {
+      "id": "meal-005", "category": "食事",
+      "pl": "Jestem pełna.", "kana": "[イェ]ステム [ペウ]ナ",
+      "ja": "お腹いっぱいです（女性形）", "en": "I'm full.", "es": "Estoy llena.",
+      "words": [
+        { "pl": "Jestem", "kana": "[イェ]ステム", "ja": "私は〜です" },
+        { "pl": "pełna", "kana": "[ペウ]ナ", "ja": "いっぱいの" }
+      ],
+      "note": "男性が言うときは Jestem pełny.（[イェ]ステム [ペウ]ニ）"
+    },
+
+    {
+      "id": "celebrate-001", "category": "お祝い",
+      "pl": "Wszystkiego najlepszego!", "kana": "フシス[キェ]ゴ ナイレプ[シェ]ゴ",
+      "ja": "お誕生日おめでとう", "en": "Happy birthday! / All the best!", "es": "¡Feliz cumpleaños! / ¡Todo lo mejor!",
+      "words": [
+        { "pl": "Wszystkiego", "kana": "フシス[キェ]ゴ", "ja": "すべての" },
+        { "pl": "najlepszego", "kana": "ナイレプ[シェ]ゴ", "ja": "最高の" }
+      ],
+      "note": "直訳は「すべての最高のことを（願います）」。誕生日以外のお祝いにも使えます"
+    },
+    {
+      "id": "celebrate-002", "category": "お祝い",
+      "pl": "Sto lat!", "kana": "スト [ラト]",
+      "ja": "おめでとう！（誕生日の歌）", "en": "Happy birthday!", "es": "¡Que vivas cien años!",
+      "words": [
+        { "pl": "Sto", "kana": "スト", "ja": "100" },
+        { "pl": "lat", "kana": "[ラト]", "ja": "年" }
+      ],
+      "note": "「100年生きられますように」という意味。誕生日などにみんなで歌うお祝いの歌の名前でもあります"
+    },
+    {
+      "id": "celebrate-003", "category": "お祝い",
+      "pl": "Wesołych Świąt!", "kana": "ヴェ[ソ]ウィフ [シフィョント]",
+      "ja": "メリークリスマス", "en": "Merry Christmas!", "es": "¡Feliz Navidad!",
+      "words": [
+        { "pl": "Wesołych", "kana": "ヴェ[ソ]ウィフ", "ja": "楽しい" },
+        { "pl": "Świąt", "kana": "[シフィョント]", "ja": "祝日" }
+      ],
+      "note": "直訳は「楽しい祝日を」。イースター（復活祭）にも使えます"
+    },
+    {
+      "id": "celebrate-004", "category": "お祝い",
+      "pl": "Szczęśliwego Nowego Roku!", "kana": "シュチェンシリ[ヴェ]ゴ ノ[ヴェ]ゴ [ロ]ク",
+      "ja": "明けましておめでとう", "en": "Happy New Year!", "es": "¡Feliz Año Nuevo!",
+      "words": [
+        { "pl": "Szczęśliwego", "kana": "シュチェンシリ[ヴェ]ゴ", "ja": "幸せな" },
+        { "pl": "Nowego", "kana": "ノ[ヴェ]ゴ", "ja": "新しい" },
+        { "pl": "Roku", "kana": "[ロ]ク", "ja": "年" }
+      ]
+    },
+
+    {
+      "id": "care-001", "category": "気づかい",
+      "pl": "Jak się masz?", "kana": "ヤク シェ [マ]シュ",
+      "ja": "元気？", "en": "How are you?", "es": "¿Qué tal? / ¿Cómo estás?",
+      "words": [
+        { "pl": "Jak", "kana": "ヤク", "ja": "どのように" },
+        { "pl": "się", "kana": "シェ", "ja": "自分を" },
+        { "pl": "masz", "kana": "[マ]シュ", "ja": "（あなたは）持つ" }
+      ],
+      "note": "直訳は「あなたは自分をどのように持っている？」"
+    },
+    {
+      "id": "care-002", "category": "気づかい",
+      "pl": "Dobrze, dziękuję.", "kana": "[ドブ]ジェ ジェン[ク]イェ",
+      "ja": "元気です、ありがとう", "en": "Fine, thank you.", "es": "Bien, gracias.",
+      "words": [
+        { "pl": "Dobrze", "kana": "[ドブ]ジェ", "ja": "良く" },
+        { "pl": "dziękuję", "kana": "ジェン[ク]イェ", "ja": "ありがとう" }
+      ],
+      "note": "Jak się masz? への返事として使えます"
+    },
+    {
+      "id": "care-003", "category": "気づかい",
+      "pl": "Miło cię widzieć!", "kana": "[ミ]ウォ チェ [ヴィ]ジェチ",
+      "ja": "会えてうれしい！", "en": "Nice to see you!", "es": "¡Qué alegría verte!",
+      "words": [
+        { "pl": "Miło", "kana": "[ミ]ウォ", "ja": "うれしい" },
+        { "pl": "cię", "kana": "チェ", "ja": "あなたを" },
+        { "pl": "widzieć", "kana": "[ヴィ]ジェチ", "ja": "見る" }
+      ],
+      "note": "直訳は「あなたを見られてうれしい」"
+    },
+    {
+      "id": "care-004", "category": "気づかい",
+      "pl": "Tęsknię za tobą.", "kana": "[テンス]クニェ ザ [ト]ボン",
+      "ja": "あなたに会いたかった", "en": "I miss you.", "es": "Te echo de menos.",
+      "words": [
+        { "pl": "Tęsknię", "kana": "[テンス]クニェ", "ja": "（私は）恋しい" },
+        { "pl": "za", "kana": "ザ", "ja": "〜を" },
+        { "pl": "tobą", "kana": "[ト]ボン", "ja": "あなた" }
+      ],
+      "note": "直訳は「私はあなたが恋しい」。会えたときにも、離れているとき（電話など）にも使えます"
+    },
+    {
+      "id": "care-005", "category": "気づかい",
+      "pl": "Kocham was!", "kana": "[コ]ハム ヴァス",
+      "ja": "みんな大好き！", "en": "I love you all!", "es": "¡Os quiero mucho!",
+      "words": [
+        { "pl": "Kocham", "kana": "[コ]ハム", "ja": "愛している" },
+        { "pl": "was", "kana": "ヴァス", "ja": "あなたたちを" }
+      ],
+      "note": "1人に言うときは Kocham cię.（[コ]ハム チェ）"
+    },
+    {
+      "id": "care-006", "category": "気づかい",
+      "pl": "Do zobaczenia!", "kana": "ド ゾバ[チェ]ニャ",
+      "ja": "またね", "en": "See you!", "es": "¡Hasta luego! / ¡Nos vemos!",
+      "words": [
+        { "pl": "Do", "kana": "ド", "ja": "〜まで" },
+        { "pl": "zobaczenia", "kana": "ゾバ[チェ]ニャ", "ja": "また会うこと" }
+      ],
+      "note": "直訳は「また会うときまで」。Do widzenia より気軽な言い方"
+    },
+
+    {
+      "id": "help-001", "category": "困ったとき",
+      "pl": "Mówię trochę po polsku.", "kana": "[ム]ヴィエ [ト]ロヘ ポ [ポル]スク",
+      "ja": "ポーランド語を少し話します", "en": "I speak a little Polish.", "es": "Hablo un poco de polaco.",
+      "words": [
+        { "pl": "Mówię", "kana": "[ム]ヴィエ", "ja": "私は話す" },
+        { "pl": "trochę", "kana": "[ト]ロヘ", "ja": "少し" },
+        { "pl": "po polsku", "kana": "ポ [ポル]スク", "ja": "ポーランド語で" }
+      ]
+    },
+    {
+      "id": "help-002", "category": "困ったとき",
+      "pl": "Uczę się polskiego.", "kana": "[ウ]チェ シェ ポル[スキェ]ゴ",
+      "ja": "ポーランド語を勉強中です", "en": "I'm learning Polish.", "es": "Estoy aprendiendo polaco.",
+      "words": [
+        { "pl": "Uczę się", "kana": "[ウ]チェ シェ", "ja": "私は学ぶ" },
+        { "pl": "polskiego", "kana": "ポル[スキェ]ゴ", "ja": "ポーランド語を" }
+      ],
+      "note": "uczę się は2語で「学ぶ」。polskiego は polski（ポーランド語）が変化した形"
+    },
+    {
+      "id": "help-003", "category": "困ったとき",
+      "pl": "Nie rozumiem.", "kana": "ニェ ロ[ズ]ミェム",
+      "ja": "わかりません", "en": "I don't understand.", "es": "No entiendo.",
+      "words": [
+        { "pl": "Nie", "kana": "ニェ", "ja": "〜ない" },
+        { "pl": "rozumiem", "kana": "ロ[ズ]ミェム", "ja": "私はわかる" }
+      ]
+    },
+    {
+      "id": "help-004", "category": "困ったとき",
+      "pl": "Proszę mówić wolniej.", "kana": "[プロ]シェ [ム]ヴィチ [ヴォル]ニェイ",
+      "ja": "もっとゆっくり話してください", "en": "Please speak more slowly.", "es": "Más despacio, por favor.",
+      "words": [
+        { "pl": "Proszę", "kana": "[プロ]シェ", "ja": "お願いします" },
+        { "pl": "mówić", "kana": "[ム]ヴィチ", "ja": "話す" },
+        { "pl": "wolniej", "kana": "[ヴォル]ニェイ", "ja": "もっとゆっくり" }
+      ]
+    },
+    {
+      "id": "help-005", "category": "困ったとき",
+      "pl": "Jak to jest po angielsku?", "kana": "ヤク ト [イェ]スト ポ アン[ギェル]スク",
+      "ja": "英語では何と言いますか？", "en": "How do you say it in English?", "es": "¿Cómo se dice en inglés?",
+      "words": [
+        { "pl": "Jak", "kana": "ヤク", "ja": "どのように" },
+        { "pl": "to jest", "kana": "ト [イェ]スト", "ja": "これは〜です" },
+        { "pl": "po angielsku", "kana": "ポ アン[ギェル]スク", "ja": "英語で" }
+      ],
+      "note": "直訳は「これは英語でどうですか？」"
+    },
+    {
+      "id": "help-006", "category": "困ったとき",
+      "pl": "Jak się mówi ___ po polsku?", "kana": "ヤク シェ [ム]ヴィ ___ ポ [ポル]スク", "say": "Jak się mówi … po polsku?",
+      "ja": "___はポーランド語で何と言いますか？", "en": "How do you say ___ in Polish?", "es": "¿Cómo se dice ___ en polaco?",
+      "words": [
+        { "pl": "Jak", "kana": "ヤク", "ja": "どのように" },
+        { "pl": "się mówi", "kana": "シェ [ム]ヴィ", "ja": "（ふつう）言う" },
+        { "pl": "po polsku", "kana": "ポ [ポル]スク", "ja": "ポーランド語で" }
+      ],
+      "note": "___ に、英語などで知りたい言葉を入れて使います。例：Jak się mówi \"cat\" po polsku?"
+    }
+  ]
+}

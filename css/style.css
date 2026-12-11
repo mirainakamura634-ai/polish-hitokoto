@@ -1,0 +1,1407 @@
+/* =========================================================
+   ポーランド語 ひとこと会話 — 見た目（デザイン）
+   参考：DESIGN.md（Airbnb）
+     ・白いキャンバスに、白いカード＋細い線
+     ・影は1種類だけ（カードにマウスを乗せたとき）
+     ・やわらかい角丸（14 / 20 / 32px）と丸いボタン
+     ・文字は太すぎない（500〜700）
+   色：指示書どおり ピンク × 水色
+   ========================================================= */
+
+:root {
+  /* 色（ピンク × 水色） */
+  --pink: #F7A8C4;          /* メインのピンク */
+  --pink-soft: #FCE3EC;     /* うすいピンク */
+  --pink-bg: #FFF8FB;       /* ごく薄いピンク */
+  --blue: #A8D8F0;          /* 水色 */
+  --blue-soft: #E3F3FB;     /* うすい水色 */
+  --accent: #E0457B;        /* 強調色（語尾の変化・アクセント） */
+  --accent-pressed: #C7336A;
+
+  /* 色（文字・線・背景：Airbnb の落ち着いたグレー） */
+  --ink: #222222;           /* 文字 */
+  --body: #3F3F3F;          /* 本文 */
+  --muted: #6A6A6A;         /* 補足の文字 */
+  --hairline: #EBEBEB;      /* 細い区切り線 */
+  --border: #DDDDDD;        /* 少し強めの線 */
+  --canvas: #FFFFFF;        /* 画面の背景 */
+  --surface-soft: #F7F7F7;  /* うすいグレーの面 */
+  --focus: #428BFF;         /* キーボード操作時の枠 */
+
+  /* 影（Airbnb は1種類だけ） */
+  --shadow: rgba(0, 0, 0, 0.02) 0 0 0 1px, rgba(0, 0, 0, 0.04) 0 2px 6px 0, rgba(0, 0, 0, 0.1) 0 4px 8px 0;
+
+  /* 文字 */
+  --font: "Nunito", "M PLUS Rounded 1c", "Hiragino Maru Gothic ProN",
+          "Hiragino Sans", "Yu Gothic UI", "Meiryo", system-ui, sans-serif;
+
+  /* 角丸（DESIGN.md：sm 8 / md 14 / lg 20 / xl 32 / full） */
+  --r-sm: 8px;
+  --r-md: 14px;
+  --r-lg: 20px;
+  --r-xl: 32px;
+  --r-full: 9999px;
+
+  /* 余白（DESIGN.md のスケール） */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+
+  --tap: 48px;              /* スマホで押しやすい最小サイズ */
+}
+
+/* ---------- 基本 ---------- */
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--canvas);
+}
+
+a { color: inherit; }
+
+/* hidden の付いたものは、どんな指定があっても隠す */
+[hidden] { display: none !important; }
+
+button { font: inherit; color: inherit; }
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: var(--r-sm);
+}
+
+.container {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: var(--s-5) var(--s-5) var(--s-8);
+}
+
+.container:focus { outline: none; }
+
+/* ---------- 上のバー ---------- */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  padding: var(--s-2) var(--s-5);
+  min-height: 72px;
+  background: var(--canvas);
+  border-bottom: 1px solid var(--hairline);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  text-decoration: none;
+  margin-right: auto;
+}
+
+/* ポーランド国旗の白赤を、ピンクでやさしく表した小さな丸 */
+.brand-flag {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--r-full);
+  background: linear-gradient(180deg, var(--canvas) 50%, var(--pink) 50%);
+  border: 2px solid var(--pink);
+  flex: none;
+}
+
+.brand-text {
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 1.1;
+  color: var(--accent);
+}
+
+.brand-text small {
+  display: block;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+/* 丸いアイコンボタン（戻る） */
+.icon-btn {
+  display: grid;
+  place-items: center;
+  width: var(--tap);
+  height: var(--tap);
+  flex: none;
+  border: 1px solid var(--border);
+  border-radius: var(--r-full);
+  background: var(--canvas);
+  font-size: 20px;
+  cursor: pointer;
+  transition: box-shadow 0.2s;
+}
+
+.icon-btn:hover { box-shadow: var(--shadow); }
+
+/* スペイン語 ON/OFF スイッチ（丸い枠の中に入れる） */
+.switch {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  min-height: var(--tap);
+  padding: 0 var(--s-3) 0 var(--s-2);
+  border: 1px solid var(--border);
+  border-radius: var(--r-full);
+  cursor: pointer;
+  user-select: none;
+  transition: box-shadow 0.2s;
+}
+
+.switch:hover { box-shadow: var(--shadow); }
+
+.switch input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+
+.switch-track {
+  position: relative;
+  width: 44px;
+  height: 28px;
+  border-radius: var(--r-full);
+  background: var(--border);
+  transition: background 0.2s;
+}
+
+.switch-thumb {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 22px;
+  height: 22px;
+  border-radius: var(--r-full);
+  background: var(--canvas);
+  box-shadow: var(--shadow);
+  transition: transform 0.2s;
+}
+
+.switch input:checked + .switch-track { background: var(--blue); }
+.switch input:checked + .switch-track .switch-thumb { transform: translateX(16px); }
+.switch input:focus-visible + .switch-track { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+.switch-label {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* ---------- ホーム：あいさつ部分 ---------- */
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: var(--s-6) var(--s-5);
+  border-radius: var(--r-xl);
+  background: var(--pink-bg);
+  margin-bottom: var(--s-7);
+}
+
+.hero-label {
+  margin: 0 0 var(--s-2);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.hero-pl {
+  margin: 0;
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.hero-kana {
+  margin: var(--s-2) 0 0;
+  font-size: 16px;
+  color: var(--muted);
+}
+
+.hero-lead {
+  margin: var(--s-4) 0 var(--s-5);
+  font-size: 16px;
+  color: var(--body);
+}
+
+/* ---------- ホーム：今日の1フレーズ ---------- */
+.today {
+  padding: var(--s-5) var(--s-4);
+  border-radius: var(--r-xl);
+  background: var(--pink-bg);
+  margin-bottom: var(--s-7);
+}
+
+.today-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--s-2);
+  margin: 0 var(--s-1) var(--s-3);
+}
+
+.today-head p { margin: 0; }
+
+.today-label {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.today-date {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.today .phrase-card { box-shadow: var(--shadow); border-color: transparent; }
+
+.today-more {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap);
+  margin: var(--s-2) var(--s-1) 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent-pressed);
+}
+
+/* ---------- ホーム：5つのコーナー ---------- */
+.section-title {
+  margin: 0 0 var(--s-4);
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.corner-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--s-5) var(--s-4);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Airbnb の「お部屋カード」のように、上に絵、下に文字 */
+.corner-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+  height: 100%;
+  text-decoration: none;
+  border-radius: var(--r-lg);
+}
+
+.corner-media {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--r-lg);
+  transition: box-shadow 0.2s;
+}
+
+.corner-media.is-pink { background: var(--pink-soft); }
+.corner-media.is-blue { background: var(--blue-soft); }
+
+.corner-card:hover .corner-media { box-shadow: var(--shadow); }
+
+.corner-icon {
+  font-size: 64px;
+  line-height: 1;
+}
+
+.corner-body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 0 var(--s-1);
+}
+
+.corner-name {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.corner-en {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.corner-desc {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+/* 復習カード：スマホでは横いっぱい・絵と文字を横に並べる */
+.corner-grid .is-wide { grid-column: 1 / -1; }
+.corner-grid .is-wide .corner-card {
+  flex-direction: row;
+  align-items: flex-start;
+  gap: var(--s-4);
+}
+/* 絵の部分は、ほかのカード1枚分と同じ幅にそろえる */
+.corner-grid .is-wide .corner-media {
+  width: calc((100% - var(--s-4)) / 2);
+  flex: none;
+}
+.corner-grid .is-wide .corner-body { padding-top: var(--s-2); }
+
+/* ---------- 各コーナーの見出し ---------- */
+.page-head {
+  margin-bottom: var(--s-5);
+  padding-bottom: var(--s-5);
+  border-bottom: 1px solid var(--hairline);
+}
+
+.page-title {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.page-sub {
+  margin: var(--s-1) 0 0;
+  color: var(--muted);
+}
+
+/* ---------- 準備中・お知らせ ---------- */
+.notice {
+  padding: var(--s-6) var(--s-5);
+  border-radius: var(--r-lg);
+  border: 1px solid var(--hairline);
+  background: var(--canvas);
+  box-shadow: var(--shadow);
+  text-align: center;
+  color: var(--muted);
+}
+
+/* ---------- ボタン（丸いピル型） ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s-2);
+  min-height: var(--tap);
+  padding: var(--s-3) var(--s-5);
+  border: none;
+  border-radius: var(--r-full);
+  font-weight: 600;
+  font-size: 16px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.15s, box-shadow 0.2s;
+}
+
+/* 白い文字が読みやすいよう、少し濃いピンクを使う */
+.btn-primary { background: var(--accent-pressed); color: var(--canvas); }
+.btn-primary:hover { filter: brightness(0.92); }
+.btn-secondary { background: var(--canvas); color: var(--ink); border: 1px solid var(--ink); }
+.btn-secondary:hover { background: var(--surface-soft); }
+
+/* ---------- フリガナのアクセント（[ ] の中） ---------- */
+.kana-accent {
+  font-weight: 700;
+  color: var(--accent);
+}
+
+/* ---------- スペイン語（スイッチが ON のときだけ表示） ---------- */
+.es { display: none; }
+body.show-es .es { display: block; }
+
+/* ---------- 読み込み中・エラー ---------- */
+.loading {
+  padding: var(--s-7) 0;
+  text-align: center;
+  color: var(--muted);
+}
+
+.notice.is-error { text-align: left; }
+.notice.is-error strong { color: var(--ink); }
+.notice-detail { font-size: 13px; color: var(--muted); }
+
+/* ---------- 発音コーナー ---------- */
+.sound-group { margin-bottom: var(--s-7); }
+
+.group-title {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.group-title small {
+  display: inline-block; /* 途中で改行されないように、ひとまとまりにする */
+  margin-left: var(--s-2);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.group-desc {
+  margin: var(--s-1) 0 var(--s-4);
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.letter-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+  gap: var(--s-3);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.letter-grid .is-long { grid-column: span 2; }
+
+.letter-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s-1);
+  width: 100%;
+  min-height: 104px;
+  padding: var(--s-3) var(--s-2);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-md);
+  background: var(--canvas);
+  cursor: pointer;
+  transition: box-shadow 0.2s, background 0.15s;
+}
+
+.letter-tile:hover { box-shadow: var(--shadow); }
+.letter-tile:active { background: var(--pink-bg); }
+
+.lt-letter {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--ink);
+}
+
+.lt-example {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* 選んだ文字の説明 */
+.sound-detail {
+  display: flex;
+  flex-wrap: wrap; /* 入りきらないときは、ヒントを文字の下に回す */
+  align-items: center;
+  gap: var(--s-4);
+  margin-bottom: var(--s-5);
+  padding-right: var(--s-7); /* 右上の × ボタンと重ならないように */
+}
+
+.sd-letter {
+  margin: 0;
+  flex: none;
+  min-width: 96px;
+  padding: var(--s-2) var(--s-4);
+  border-radius: var(--r-lg);
+  background: var(--pink-soft);
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+}
+
+/* 「ci / si / zi / ni」のような長いものは小さめに */
+.sd-letter.is-long { font-size: 28px; padding: var(--s-4); }
+
+.hint-box { flex: 1 1 160px; min-width: 0; }
+
+.hint-label {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.hint-text {
+  margin: var(--s-1) 0 0;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.sheet-sub {
+  margin: 0 0 var(--s-2);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.sheet-tip {
+  margin: var(--s-4) 0 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* 例の単語の中で、その文字だけ色を付ける */
+.letter-mark {
+  background: none;
+  color: var(--accent);
+}
+
+/* ---------- フレーズカード（全コーナー共通） ---------- */
+.phrase-card {
+  padding: var(--s-5);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-lg);
+  background: var(--canvas);
+}
+
+/* 1. ポーランド語 */
+.pc-pl {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+/* 2. フリガナ */
+.pc-kana {
+  margin: var(--s-1) 0 0;
+  font-size: 20px;
+  color: var(--body);
+}
+
+/* 3. 単語ごとの分解 */
+.pc-words {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+  list-style: none;
+  margin: var(--s-4) 0 0;
+  padding: 0;
+}
+
+.pc-word {
+  display: flex;
+  flex-direction: column;
+  padding: var(--s-2) var(--s-3);
+  border-radius: var(--r-md);
+  background: var(--blue-soft);
+  line-height: 1.4;
+}
+
+.pc-word-pl { font-weight: 700; }
+.pc-word-kana { font-size: 13px; color: var(--body); }
+.pc-word-ja { font-size: 13px; color: var(--muted); }
+
+/* 4. 全体の意味 */
+.pc-meaning {
+  margin-top: var(--s-4);
+  padding-top: var(--s-4);
+  border-top: 1px solid var(--hairline);
+}
+
+.pc-meaning p { margin: 0; }
+
+.pc-ja {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.pc-en,
+.pc-es {
+  margin-top: var(--s-1) !important;
+  font-size: 16px;
+  color: var(--body);
+}
+
+.pc-lang {
+  display: inline-block;
+  min-width: 28px;
+  margin-right: var(--s-2);
+  padding: 0 var(--s-1);
+  border-radius: var(--r-sm);
+  background: var(--surface-soft);
+  font-size: 12px;
+  font-weight: 700;
+  text-align: center;
+  color: var(--muted);
+}
+
+.pc-note {
+  margin: var(--s-3) 0 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* 5. 音声ボタン */
+.pc-audio {
+  display: flex;
+  gap: var(--s-2);
+  margin-top: var(--s-5);
+}
+
+.btn-audio {
+  flex: 1;
+  padding-left: var(--s-3);
+  padding-right: var(--s-3);
+  white-space: nowrap;
+  background: var(--blue-soft);
+  color: var(--ink);
+}
+
+.btn-audio:hover { background: var(--blue); }
+
+.pc-audio-msg {
+  margin: var(--s-2) 0 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent-pressed);
+}
+
+.pc-audio-msg:empty { display: none; }
+
+/* ---------- 決まり文句コーナー ---------- */
+
+/* カテゴリの切り替え（スマホでは横にスクロール） */
+.cat-tabs {
+  display: flex;
+  gap: var(--s-2);
+  list-style: none;
+  margin: 0 calc(var(--s-5) * -1) var(--s-6);
+  padding: 0 var(--s-5) var(--s-2);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.cat-tabs::-webkit-scrollbar { display: none; }
+
+.cat-tab {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  min-height: var(--tap);
+  padding: var(--s-2) var(--s-4);
+  border: 1px solid var(--border);
+  border-radius: var(--r-full);
+  background: var(--canvas);
+  text-decoration: none;
+  white-space: nowrap;
+  font-size: 14px;
+  font-weight: 600;
+  transition: box-shadow 0.2s, background 0.15s;
+}
+
+.cat-tab:hover { box-shadow: var(--shadow); }
+
+.cat-tab.is-active {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--canvas);
+}
+
+.cat-icon { font-size: 16px; }
+
+.cat-count {
+  min-width: 22px;
+  padding: 0 var(--s-1);
+  border-radius: var(--r-full);
+  background: var(--surface-soft);
+  color: var(--muted);
+  font-size: 12px;
+  text-align: center;
+}
+
+.cat-tab.is-active .cat-count {
+  background: var(--accent-pressed);
+  color: var(--canvas);
+}
+
+/* フレーズカードの並び（スマホ1列・PC2列） */
+.phrase-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--s-4);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.phrase-grid > li { display: flex; }
+.phrase-grid .phrase-card { flex: 1; display: flex; flex-direction: column; }
+.phrase-grid .pc-audio { margin-top: auto; padding-top: var(--s-5); }
+
+/* ---------- パターンコーナー ---------- */
+
+/* 変化した語尾（濃いピンク） */
+.ending {
+  background: none;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+/* 「語尾が変わる / 変わらない」の小さなラベル */
+.change-badge {
+  display: inline-block;
+  padding: 2px var(--s-2);
+  border-radius: var(--r-full);
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.change-badge.is-change { background: var(--pink-soft); color: var(--accent-pressed); }
+.change-badge.is-same { background: var(--blue-soft); color: var(--ink); }
+
+/* パターンの一覧 */
+.pattern-list {
+  display: grid;
+  gap: var(--s-3);
+  list-style: none;
+  margin: 0 0 var(--s-7);
+  padding: 0;
+}
+
+.pattern-item {
+  display: flex;
+  align-items: center;
+  gap: var(--s-4);
+  padding: var(--s-4) var(--s-5);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-lg);
+  background: var(--canvas);
+  text-decoration: none;
+  transition: box-shadow 0.2s;
+}
+
+.pattern-item:hover { box-shadow: var(--shadow); }
+
+.pattern-num {
+  flex: none;
+  font-size: 28px;
+  line-height: 1;
+  color: var(--accent);
+}
+
+.pattern-main {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.pattern-pl { font-size: 20px; font-weight: 700; }
+.pattern-kana { font-size: 14px; color: var(--body); }
+.pattern-ja { font-size: 14px; color: var(--muted); }
+
+/* 文づくりの画面 */
+.pattern-step {
+  margin: 0 0 var(--s-1);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.pattern-head-kana {
+  margin: var(--s-1) 0 0;
+  font-size: 16px;
+  color: var(--body);
+}
+
+.grammar-note {
+  margin: var(--s-3) 0 0;
+  font-size: 14px;
+  color: var(--body);
+}
+
+.builder { margin-bottom: var(--s-7); }
+
+.builder-title {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  margin: var(--s-5) 0 var(--s-3);
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.builder-step {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: var(--r-full);
+  background: var(--accent-pressed);
+  color: var(--canvas);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.word-group { margin-bottom: var(--s-4); }
+
+.word-group-title {
+  margin: 0 0 var(--s-2);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.word-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.word-chip {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: var(--tap);
+  padding: var(--s-2) var(--s-4);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--canvas);
+  line-height: 1.3;
+  cursor: pointer;
+  transition: box-shadow 0.2s, background 0.15s;
+}
+
+.word-chip:hover { box-shadow: var(--shadow); }
+
+.word-chip.is-selected {
+  border-color: var(--accent-pressed);
+  background: var(--pink-soft);
+}
+
+.wc-pl { font-weight: 700; }
+.wc-ja { font-size: 12px; color: var(--muted); }
+
+.change-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-1) var(--s-2);
+  margin: 0 0 var(--s-3);
+  padding: var(--s-3) var(--s-4);
+  border-radius: var(--r-md);
+  background: var(--pink-bg);
+  font-size: 14px;
+}
+
+.change-box [lang="pl"] { font-size: 16px; font-weight: 600; }
+
+.change-label {
+  padding: 2px var(--s-2);
+  border-radius: var(--r-sm);
+  background: var(--accent-pressed);
+  color: var(--canvas);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.pager {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--s-2);
+  flex-wrap: wrap;
+}
+
+/* ミニ文法メモ */
+.grammar-index { margin-bottom: var(--s-7); }
+
+.grammar-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.grammar-btn {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  min-height: var(--tap);
+  padding: var(--s-2) var(--s-4);
+  border: 1px solid var(--border);
+  border-radius: var(--r-full);
+  background: var(--canvas);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: box-shadow 0.2s;
+}
+
+.grammar-btn:hover { box-shadow: var(--shadow); }
+
+.grammar-count {
+  margin: 0;
+  padding-right: var(--s-7);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.grammar-title {
+  margin: var(--s-1) 0 var(--s-4);
+  padding-right: var(--s-7);
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.grammar-points {
+  margin: 0 0 var(--s-5);
+  padding-left: 1.2em;
+  color: var(--body);
+}
+
+.grammar-points li + li { margin-top: var(--s-2); }
+
+.grammar-table-wrap {
+  margin-bottom: var(--s-5);
+  overflow-x: auto;
+}
+
+.grammar-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.grammar-table th,
+.grammar-table td {
+  padding: var(--s-2) var(--s-3);
+  border-bottom: 1px solid var(--hairline);
+  text-align: left;
+  vertical-align: top;
+}
+
+.grammar-table thead th {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.grammar-table tbody th { font-weight: 600; }
+
+.gt-pl { display: block; font-size: 16px; font-weight: 600; }
+.gt-kana { display: block; font-size: 12px; color: var(--body); }
+
+.gx-list {
+  display: grid;
+  gap: var(--s-2);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.gx-item {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  padding: var(--s-3) var(--s-4);
+  border-radius: var(--r-md);
+  background: var(--blue-soft);
+}
+
+.gx-text { flex: 1; min-width: 0; }
+.gx-text p { margin: 0; }
+.gx-pl { font-size: 20px; font-weight: 700; }
+.gx-kana { font-size: 14px; color: var(--body); }
+.gx-ja { font-size: 14px; color: var(--muted); }
+.gx-say { border: none; }
+
+.grammar-pager {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--s-2);
+  margin-top: var(--s-5);
+}
+
+/* ---------- 数字コーナー ---------- */
+.listen-all {
+  display: flex;
+  gap: var(--s-2);
+  max-width: 420px;
+  margin-bottom: var(--s-2);
+}
+
+.number-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(116px, 1fr));
+  gap: var(--s-3);
+  list-style: none;
+  margin: var(--s-4) 0 0;
+  padding: 0;
+}
+
+.number-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 140px;
+  padding: var(--s-3) var(--s-2);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-md);
+  background: var(--canvas);
+  line-height: 1.3;
+  cursor: pointer;
+  transition: box-shadow 0.2s, background 0.15s;
+}
+
+.number-tile:hover { box-shadow: var(--shadow); }
+.number-tile:active { background: var(--blue-soft); }
+
+.nt-value {
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--accent-pressed);
+}
+
+.nt-pl {
+  margin-top: var(--s-2);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.nt-kana {
+  font-size: 13px;
+  color: var(--body);
+}
+
+.notice-soft {
+  margin: 0;
+  padding: var(--s-4) var(--s-5);
+  border-radius: var(--r-md);
+  background: var(--surface-soft);
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* ---------- お気に入り・実際に使えた！ボタン ---------- */
+.pc-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+  margin-top: var(--s-3);
+  padding-top: var(--s-3);
+  border-top: 1px solid var(--hairline);
+}
+
+.chip-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-1);
+  min-height: 40px;
+  padding: var(--s-1) var(--s-3);
+  border: 1px solid var(--border);
+  border-radius: var(--r-full);
+  background: var(--canvas);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.chip-btn:hover { background: var(--surface-soft); }
+
+.fav-btn[aria-pressed="true"] {
+  border-color: var(--accent-pressed);
+  background: var(--pink-soft);
+  color: var(--accent-pressed);
+}
+
+.used-btn[aria-pressed="true"] {
+  border-color: var(--blue);
+  background: var(--blue-soft);
+}
+
+/* ---------- 復習コーナー ---------- */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--s-2);
+  list-style: none;
+  margin: 0 0 var(--s-5);
+  padding: 0;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: var(--s-3) var(--s-1);
+  border-radius: var(--r-md);
+  line-height: 1.2;
+}
+
+.stat.is-pink { background: var(--pink-soft); }
+.stat.is-blue { background: var(--blue-soft); }
+
+.stat-num { font-size: 28px; font-weight: 700; }
+.stat-label { font-size: 12px; font-weight: 600; color: var(--body); }
+
+.start-list {
+  display: grid;
+  gap: var(--s-3);
+  margin-bottom: var(--s-7);
+}
+
+.start-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  width: 100%;
+  min-height: 64px;
+  padding: var(--s-3) var(--s-5);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-lg);
+  background: var(--canvas);
+  text-align: left;
+  cursor: pointer;
+  transition: box-shadow 0.2s;
+}
+
+.start-btn:first-child {
+  border-color: var(--accent-pressed);
+  background: var(--pink-bg);
+}
+
+.start-btn:hover:not(:disabled) { box-shadow: var(--shadow); }
+.start-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.start-label { font-size: 16px; font-weight: 700; }
+.start-sub { font-size: 13px; color: var(--muted); }
+
+.mini-section { margin-bottom: var(--s-6); }
+
+.mini-list {
+  display: grid;
+  list-style: none;
+  margin: var(--s-3) 0 0;
+  padding: 0;
+  border-top: 1px solid var(--hairline);
+}
+
+.mini-row {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  min-height: var(--tap);
+  padding: var(--s-3) var(--s-1);
+  border: none;
+  border-bottom: 1px solid var(--hairline);
+  background: none;
+  text-align: left;
+  cursor: pointer;
+}
+
+.mini-row:hover { background: var(--surface-soft); }
+
+.mini-pl { font-weight: 700; }
+.mini-ja { font-size: 14px; color: var(--muted); }
+.mini-ja small { margin-left: var(--s-1); font-size: 12px; }
+
+/* 出題中 */
+.quiz-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--s-2);
+}
+
+.quiz-quit {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.quiz-count { font-size: 14px; font-weight: 700; }
+
+.quiz-bar {
+  height: 8px;
+  margin-bottom: var(--s-5);
+  border-radius: var(--r-full);
+  background: var(--surface-soft);
+  overflow: hidden;
+}
+
+.quiz-bar span {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: var(--r-full);
+  background: var(--pink);
+  transform-origin: left center; /* 左から右へのびる */
+  transition: transform 0.3s;
+}
+
+.quiz-card {
+  padding: var(--s-6) var(--s-5);
+  border-radius: var(--r-xl);
+  background: var(--pink-bg);
+  text-align: center;
+  margin-bottom: var(--s-5);
+}
+
+.quiz-source {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.quiz-prompt {
+  margin: var(--s-2) 0;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.quiz-hint {
+  margin: 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.quiz-reveal { width: 100%; }
+
+.quiz-answer { margin-bottom: var(--s-4); }
+
+/* 「覚えた／まだ」は画面の下に固定して、スクロールしなくても押せるようにする */
+.quiz-sticky {
+  position: sticky;
+  bottom: 0;
+  margin: 0 calc(var(--s-5) * -1);
+  padding: var(--s-3) var(--s-5) var(--s-4);
+  border-top: 1px solid var(--hairline);
+  background: var(--canvas);
+}
+
+.quiz-answer { scroll-margin-top: 88px; }
+
+.quiz-ask {
+  margin: 0 0 var(--s-2);
+  text-align: center;
+  font-weight: 600;
+}
+
+.quiz-judge {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--s-3);
+}
+
+.judge-btn { min-height: 56px; font-size: 16px; }
+.judge-btn.is-notyet { background: var(--canvas); border: 1px solid var(--border); }
+.judge-btn.is-learned { background: var(--blue); }
+.judge-btn.is-notyet:hover { background: var(--surface-soft); }
+.judge-btn.is-learned:hover { filter: brightness(0.95); }
+
+.quiz-summary .stats { grid-template-columns: repeat(2, 1fr); max-width: 320px; margin: var(--s-5) auto; }
+
+/* ---------- 下から出てくるシート ---------- */
+.sheet {
+  width: 100%;
+  max-width: 100%;
+  max-height: 90vh;
+  margin: auto 0 0;
+  padding: 0;
+  border: none;
+  border-radius: var(--r-xl) var(--r-xl) 0 0;
+  background: var(--canvas);
+  color: var(--ink);
+  box-shadow: var(--shadow);
+}
+
+.sheet::backdrop { background: rgba(0, 0, 0, 0.4); }
+
+.sheet[open] { animation: sheet-up 0.25s ease-out; }
+
+@keyframes sheet-up {
+  from { transform: translateY(40px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.sheet-inner {
+  position: relative;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: var(--s-5);
+}
+
+.sheet-close {
+  position: absolute;
+  top: var(--s-4);
+  right: var(--s-4);
+  font-size: 22px;
+}
+
+/* ---------- 画面が少し広いとき（タブレット） ---------- */
+@media (min-width: 600px) {
+  .container { padding: var(--s-6) var(--s-6) var(--s-8); }
+  .hero { padding: var(--s-7) var(--s-7); }
+  .today { padding: var(--s-6); }
+  .corner-grid { grid-template-columns: repeat(3, 1fr); }
+  .corner-grid .is-wide { grid-column: span 2; }
+
+  /* シートは画面の真ん中に出す */
+  .sheet {
+    max-width: 560px;
+    margin: auto;
+    border-radius: var(--r-xl);
+  }
+  .sheet-inner { padding: var(--s-6); }
+  .cat-tabs { flex-wrap: wrap; overflow: visible; margin-left: 0; margin-right: 0; padding-left: 0; padding-right: 0; }
+}
+
+@media (min-width: 840px) {
+  .phrase-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ---------- 画面が広いとき（PC）：5つを1列に並べる ---------- */
+@media (min-width: 960px) {
+  .corner-grid { grid-template-columns: repeat(5, 1fr); }
+  .corner-grid .is-wide { grid-column: auto; }
+  .corner-grid .is-wide .corner-card { flex-direction: column; align-items: stretch; gap: var(--s-3); }
+  .corner-grid .is-wide .corner-media { width: auto; max-width: none; }
+}
+
+/* 動きを減らす設定の人には、アニメーションを止める */
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}

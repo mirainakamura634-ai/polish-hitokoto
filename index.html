@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F7A8C4">
+  <title>ポーランド語 ひとこと会話</title>
+
+  <!-- フォント（Google Fonts・無料）
+       Nunito：ポーランド語の特殊文字（ą ę ć ł ń ó ś ź ż）に対応
+       M PLUS Rounded 1c：読みやすい丸ゴシックの日本語 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 上のバー（戻るボタン・タイトル・スペイン語の切り替え） -->
+  <header class="topbar">
+    <button class="icon-btn" id="back-btn" type="button" aria-label="ホームに戻る" hidden>←</button>
+    <a class="brand" href="#/">
+      <span class="brand-flag" aria-hidden="true"></span>
+      <span class="brand-text">Polski <small>ひとこと会話</small></span>
+    </a>
+    <label class="switch" title="スペイン語訳を表示する">
+      <input type="checkbox" id="es-toggle">
+      <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
+      <span class="switch-label">ES</span>
+    </label>
+  </header>
+
+  <!-- ここに各画面の中身が入ります（js/app.js が書き込みます） -->
+  <main id="app" class="container" tabindex="-1"></main>
+
+  <!-- 下から出てくるシート（文字の説明などを出す窓） -->
+  <dialog id="sheet" class="sheet" aria-labelledby="sheet-title">
+    <div class="sheet-inner">
+      <button class="icon-btn sheet-close" type="button" data-close-sheet aria-label="閉じる">×</button>
+      <div id="sheet-body"></div>
+    </div>
+  </dialog>
+
+  <!-- 読み込む順番が大事です（下のファイルは上のファイルの道具を使います） -->
+  <script src="js/storage.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/speech.js"></script>
+  <script src="js/card.js"></script>
+  <script src="js/sounds.js"></script>
+  <script src="js/phrases.js"></script>
+  <script src="js/patterns.js"></script>
+  <script src="js/numbers.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/review.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
